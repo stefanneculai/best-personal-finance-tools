@@ -111,6 +111,7 @@ A good calculator is sometimes all you need. These are free, browser-based, and 
 * [Emergency Fund Calculator](https://www.financialaha.com/financial-calculators/emergency-fund-calculator/) — three to twelve months target based on your real expenses.
 * [Retirement Calculator](https://www.financialaha.com/financial-calculators/retirement-calculator/) — withdrawal phase modeling, not just accumulation.
 * [401(k) Calculator](https://www.financialaha.com/financial-calculators/401k-calculator/) — with employer match, vesting, and contribution caps.
+* [401(k) Match Calculator by Paycheck](https://401kcalculate.org/401k-match-calculator) — models employer matching per paycheck and estimates a potential year-end true-up. Best for workers comparing how to spread contributions across the year. Free, no signup.
 * [Roth IRA Growth Calculator](https://www.financialaha.com/financial-calculators/roth-ira-growth-calculator/) — tax-free compound growth.
 * [HSA Calculator](https://www.financialaha.com/financial-calculators/hsa-calculator/) — triple tax-advantaged growth.
 * [Inflation Calculator](https://www.financialaha.com/financial-calculators/inflation-calculator/) — future purchasing power of a dollar.
