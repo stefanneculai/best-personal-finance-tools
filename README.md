@@ -104,6 +104,7 @@ A good calculator is sometimes all you need. These are free, browser-based, and 
 * [Compound Interest Calculator](https://www.financialaha.com/financial-calculators/compound-interest-calculator/) — visualize growth from periodic contributions.
 * [Net Worth Calculator](https://www.financialaha.com/financial-calculators/net-worth-calculator/) — assets minus liabilities, with multi-currency support.
 * [Mortgage Payment Calculator](https://www.financialaha.com/financial-calculators/mortgage-payment-calculator/) — principal, interest, PMI, escrow breakdown.
+* [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/) estimates costs and net proceeds on short-term property finance. Best for UK limited companies. Free, no sign-up.
 * [Home Affordability Calculator](https://www.financialaha.com/financial-calculators/home-affordability-calculator/) — how much house you can actually afford on your income.
 * [Rent vs Buy Calculator](https://www.financialaha.com/financial-calculators/rent-vs-buy-calculator/) — break-even comparison with maintenance, taxes, appreciation, opportunity cost.
 * [Debt Payoff Calculator](https://www.financialaha.com/financial-calculators/debt-payoff-calculator/) — snowball or avalanche, side by side.
