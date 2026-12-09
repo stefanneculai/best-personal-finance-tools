@@ -169,6 +169,7 @@ All 44 calculators are listed in the [FinancialAha calculator index](https://www
 | **[ProjectionLab](https://projectionlab.com)** | Detailed Monte Carlo retirement projections with scenario modeling. | Free / $108/yr Premium | [ProjectionLab alternatives](https://www.financialaha.com/alternatives/projection-lab/) |
 | **[Boldin](https://www.boldin.com)** (formerly NewRetirement) | Retirement planning with Social Security, taxes and healthcare. | Free / $120/yr | n/a |
 | **[Empower Retirement Planner](https://www.empower.com/personal-investors)** | Free retirement projection if you already use Empower for net worth. | Free | [Empower alternatives](https://www.financialaha.com/alternatives/empower/) |
+| **[RetireStudio](https://retirestudio.app/fire-planner/)** | International and expat FIRE planning across 78 countries with local tax wrappers, healthcare bridges, pensions, and Monte Carlo stress tests. | Web, iOS & Android | [RetireStudio vs. ProjectionLab](https://retirestudio.app/welcome/projectionlab-alternative/) |
 
 ---
 
