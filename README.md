@@ -133,6 +133,7 @@ A good calculator is sometimes all you need. These are free, browser-based, and 
 * [Debt Payoff Calculator](https://www.financialaha.com/financial-calculators/debt-payoff-calculator/): snowball and avalanche, side by side.
 * [Credit Card Payoff Calculator](https://www.financialaha.com/financial-calculators/credit-card-payoff-calculator/): months to payoff at any payment level.
 * [Student Loan Calculator](https://www.financialaha.com/financial-calculators/student-loan-calculator/): repayment plans and refinance impact.
+* [loanrates.fyi](https://loanrates.fyi): compare a mortgage, car or personal loan rate with what other US borrowers actually paid, using public HMDA lender data. Best for checking a quote before you sign. Free.
 
 **Cars**
 * [Auto Loan Calculator](https://www.financialaha.com/financial-calculators/auto-loan-calculator/): car payment with trade-in value, down payment, and total loan cost.
