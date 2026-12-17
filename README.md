@@ -137,6 +137,7 @@ A good calculator is sometimes all you need. These are free, browser-based, and 
 **Cars**
 * [Auto Loan Calculator](https://www.financialaha.com/financial-calculators/auto-loan-calculator/): car payment with trade-in value, down payment, and total loan cost.
 * [Car Affordability Calculator](https://www.financialaha.com/financial-calculators/car-affordability-calculator/): a car price range based on your budget and income.
+* [Relvue Repair or Replace Calculator](https://www.knowyourrelvue.com/examples/repair-or-replace-car) compares the cash costs of repair and replacement over the same period and estimates the break-even month. Best for drivers weighing a repair quote against buying another car. Free, no signup.
 
 **Pay and taxes**
 * [Paycheck Calculator](https://www.financialaha.com/financial-calculators/paycheck-calculator/): take-home pay after federal, state, FICA and deductions.
