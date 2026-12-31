@@ -117,6 +117,7 @@ A good calculator is sometimes all you need. These are free, browser-based, and 
 **FIRE and retirement**
 * [FIRE Calculator](https://www.financialaha.com/financial-calculators/fire-calculator/): your financial independence number and savings rate target.
 * [Coast FIRE Calculator](https://www.financialaha.com/financial-calculators/coast-fire-calculator/): the age at which contributions can stop and savings still grow to the target.
+* [401kCalc](https://401kcalc.net/): free, browser-only 401(k) retirement calculator with 2027 IRS limits, employer match caps, fees, and 4% rule income.
 * [Compound Interest Calculator](https://www.financialaha.com/financial-calculators/compound-interest-calculator/): growth from periodic contributions.
 * [Retirement Calculator](https://www.financialaha.com/financial-calculators/retirement-calculator/): withdrawal phase modeling, not just accumulation.
 * [401(k) Calculator](https://www.financialaha.com/financial-calculators/401k-calculator/): with employer match and contribution caps.
